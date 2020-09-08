@@ -2,6 +2,7 @@
 
 Toimialuetta koskevaan ryhmäkäytäntöön tehtiin seuraavat muutokset:
 
-* tili lukkiutuu kolmesta virheellisestä salasanasta
-* ainoastaan järjestelmänvalvoja voi avata lukituksen
-* virheellisten salasanojen laskuri nollataan 24 tunnissa  
+* Tili lukkiutuu kolmesta virheellisestä salasanasta
+* Ainoastaan järjestelmänvalvoja voi avata lukituksen
+* Virheellisten salasanojen laskuri nollataan 24 tunnissa
+* Pakotettu uloskirjaus sallittujen kirjautumisaikojen ulkopuolella
