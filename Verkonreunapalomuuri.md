@@ -1,11 +1,11 @@
 # Suunnitelma testiverkosta
 Palomuuria ja konfiguraatioita testataan verkossa, joka on kuvattu alla:
 
- ---- laita linkki kuvaan-----
+![Verkonreunapalomuurin verkot](https://github.com/MarkoHietapohja/Tietoturva/blob/master/Docs/Pics/VerkonreunaPalmuuri.png)
 
 ## Palomuurin verkkoliitynnät
 
-![Verkonreunapalomuurin liitynnät](https://github.com/MarkoHietapohja/Tietoturva/blob/master/Docs/Pics/VerkonreunaPalomuuri-PalomuuriNIC.png)
+![Verkonreunapalomuurin liitynnät](https://github.com/MarkoHietapohja/Tietoturva/blob/master/Docs/Pics/Verkonreuna-PalomuuriNIC.png)
 
 ## CentOS-palomuurin asetukset
 käyttöjärjestelmä CentOS 8.2
